@@ -1,0 +1,6 @@
+{
+  "appId": "com.wordery.app",
+  "appName": "Wordery",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
